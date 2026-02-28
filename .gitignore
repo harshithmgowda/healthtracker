@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment files (keep a checked-in template)
+.env*
+!.env.example
+
+# Editor / IDE
+.idea/
+.vscode/
+
+# Vite / tooling caches
+.vite/
+node_modules/.vite/
+*.tsbuildinfo
+
+# Optional: local sqlite/db files (if any are created during dev)
+*.db
+*.sqlite
+*.sqlite3

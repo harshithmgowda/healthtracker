@@ -1,0 +1,5 @@
+{
+  "name": "HealthFlow AI",
+  "description": "AI-powered health assistant for symptom checking and medication reminders.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
